@@ -121,7 +121,6 @@ function App() {
       <p className="text-gray-300">GitHub, Google Cloud, AWS, Linux/Unix, Slack, Jira, PuTTY</p>
     </div>
   </div>
-</section>
 
 </motion.section>
 
