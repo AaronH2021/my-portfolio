@@ -151,14 +151,14 @@ function App() {
         >
           <div className="grid md:grid-cols-3 gap-8 items-center mb-10">
             <div className="md:col-span-2">
-              <h3 className="text-3xl font-semibold">Abilities</h3>
+              <h3 className="text-3xl font-semibold">Skills</h3>
               <p className="text-gray-300 mt-3">
                 Technologies I use to build full-stack, AI, and data-focused
                 applications.
               </p>
             </div>
 
-            <SectionVisual type="brain" />
+            <SectionVisual type="lightbulb" />
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -223,7 +223,7 @@ function App() {
               transition={{ duration: 0.7 }}
               viewport={{ once: true }}
             >
-              <SectionVisual type="robot" />
+              <SectionVisual type="laptop" />
             </motion.div>
           </div>
 
@@ -283,12 +283,16 @@ function App() {
 
           <div className="space-y-6 border-l border-white/10 pl-6">
             {[
-              ["2021 - 2022", "Web Developer Intern @ My Influency"],
+              ["2021 - 2023", "Full Stack Developer @ My Influency"],
               ["2023", "B.S. Computer Science @ UC Riverside"],
-              ["2024", "Software Engineer Intern @ Arctex"],
+              ["2024", "Software Engineer @ Arctex"],
               [
                 "2024 - Present",
                 "M.S. Artificial Intelligence @ San Jose State University",
+              ],
+              [
+                "2024 - 2025",
+                "Data Operations Specialist @ Apple",
               ],
               [
                 "2025 - Present",
