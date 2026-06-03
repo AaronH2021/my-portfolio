@@ -84,7 +84,7 @@ function App() {
               </a>
 
               <a
-                href="https://drive.google.com/file/d/100cgBdEWHU7ulmDvZCDJOgGmbCERsY2B/view?usp=sharing"
+                href="https://drive.google.com/file/d/1BfYZe8N9N0uErOuZ_JHd4dtPxc38iJ5c/view?usp=sharing"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="border border-white/20 hover:border-teal-400 text-white font-semibold py-3 px-6 rounded-full transition inline-flex items-center gap-2"
@@ -232,9 +232,9 @@ function App() {
 
           <div className="space-y-6 border-l border-white/10 pl-6">
             {[
-              ["2021 - 2022", "Web Developer Intern @ My Influency"],
+              ["2021 - 2023", "Full Stack Developer @ My Influency"],
               ["2023", "B.S. Computer Science @ UC Riverside"],
-              ["2024", "Software Engineer Intern @ Arctex"],
+              ["2024", "Software Engineer @ Arctex"],
               ["2024 - Present", "M.S. Artificial Intelligence @ San Jose State University"],
               ["2025 - Present", "Building AI, recommender, and full-stack projects"],
             ].map(([year, text]) => (
