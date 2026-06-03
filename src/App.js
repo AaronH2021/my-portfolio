@@ -3,6 +3,7 @@ import "./index.css";
 import { FaGithub, FaLinkedin, FaEnvelope, FaFileAlt } from "react-icons/fa";
 import { motion } from "framer-motion";
 import Hero3D from "./components/Hero3D";
+import SectionVisual from "./components/SectionVisual";
 
 const projects = [
   {
@@ -48,16 +49,23 @@ function App() {
           <h1 className="text-xl font-bold">Aaron Hung</h1>
 
           <div className="hidden md:flex gap-6 text-gray-300">
-            <a href="#about" className="hover:text-teal-400">About</a>
-            <a href="#projects" className="hover:text-teal-400">Work</a>
-            <a href="#skills" className="hover:text-teal-400">Skills</a>
-            <a href="#contact" className="hover:text-teal-400">Contact</a>
+            <a href="#about" className="hover:text-teal-400">
+              About
+            </a>
+            <a href="#projects" className="hover:text-teal-400">
+              Work
+            </a>
+            <a href="#skills" className="hover:text-teal-400">
+              Skills
+            </a>
+            <a href="#contact" className="hover:text-teal-400">
+              Contact
+            </a>
           </div>
         </div>
       </nav>
 
       <main className="max-w-6xl mx-auto px-6">
-        {/* Hero */}
         <section className="min-h-[85vh] grid md:grid-cols-2 gap-12 items-center">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -84,7 +92,7 @@ function App() {
               </a>
 
               <a
-                href="https://drive.google.com/file/d/1BfYZe8N9N0uErOuZ_JHd4dtPxc38iJ5c/view?usp=sharing"
+                href="https://drive.google.com/file/d/100cgBdEWHU7ulmDvZCDJOgGmbCERsY2B/view?usp=sharing"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="border border-white/20 hover:border-teal-400 text-white font-semibold py-3 px-6 rounded-full transition inline-flex items-center gap-2"
@@ -99,13 +107,12 @@ function App() {
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.7 }}
-            className="bg-gray-900/60 border border-white/10 rounded-3xl p-6 shadow-2xl"
+            className="bg-gray-900/60 border border-white/10 rounded-3xl p-3 shadow-2xl"
           >
             <Hero3D />
           </motion.div>
         </section>
 
-        {/* About */}
         <motion.section
           id="about"
           className="mt-24 grid md:grid-cols-3 gap-8"
@@ -134,7 +141,6 @@ function App() {
           </div>
         </motion.section>
 
-        {/* Skills */}
         <motion.section
           id="skills"
           className="mt-24"
@@ -143,36 +149,82 @@ function App() {
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
         >
-          <h3 className="text-3xl font-semibold mb-8">Skills</h3>
+          <div className="grid md:grid-cols-3 gap-8 items-center mb-10">
+            <div className="md:col-span-2">
+              <h3 className="text-3xl font-semibold">Abilities</h3>
+              <p className="text-gray-300 mt-3">
+                Technologies I use to build full-stack, AI, and data-focused
+                applications.
+              </p>
+            </div>
+
+            <SectionVisual type="brain" />
+          </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
-              ["Languages", "Python, Java, JavaScript, C++, SQL, HTML, CSS, LaTeX"],
+              [
+                "Languages",
+                "Python, Java, JavaScript, C++, SQL, HTML, CSS, LaTeX",
+              ],
               ["Frontend", "React.js, TailwindCSS, Three.js, jQuery"],
-              ["Backend & Databases", "Django, MySQL, MongoDB, Firebase, Axios"],
+              [
+                "Backend & Databases",
+                "Django, MySQL, MongoDB, Firebase, Axios",
+              ],
               ["AI/ML & Data", "TensorFlow, NumPy, OpenCV, scikit-learn"],
-              ["Tools & Platforms", "GitHub, Google Cloud, AWS, Linux/Unix, Slack, Jira, PuTTY"],
-              ["Focus Areas", "Web Apps, AI Systems, Recommenders, Data Tools"],
+              [
+                "Tools & Platforms",
+                "GitHub, Google Cloud, AWS, Linux/Unix, Slack, Jira, PuTTY",
+              ],
+              [
+                "Focus Areas",
+                "Web Apps, AI Systems, Recommenders, Data Tools",
+              ],
             ].map(([title, content]) => (
               <motion.div
                 key={title}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
                 whileHover={{ scale: 1.03 }}
+                transition={{ duration: 0.45 }}
+                viewport={{ once: true }}
                 className="bg-gray-900 border border-white/10 rounded-2xl p-6"
               >
-                <h4 className="text-xl font-semibold text-white mb-3">{title}</h4>
+                <h4 className="text-xl font-semibold text-white mb-3">
+                  {title}
+                </h4>
                 <p className="text-gray-300">{content}</p>
               </motion.div>
             ))}
           </div>
         </motion.section>
 
-        {/* Projects */}
         <section id="projects" className="mt-24">
-          <div className="flex justify-between items-end mb-8">
-            <div>
+          <div className="grid md:grid-cols-3 gap-8 items-center mb-10">
+            <motion.div
+              className="md:col-span-2"
+              initial={{ opacity: 0, x: -40 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.7 }}
+              viewport={{ once: true }}
+            >
               <p className="text-teal-400 mb-2">My Current Work</p>
               <h3 className="text-3xl font-semibold">Featured Projects</h3>
-            </div>
+              <p className="text-gray-300 mt-3">
+                A collection of AI, recommendation, data, and full-stack web
+                applications.
+              </p>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, x: 40 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.7 }}
+              viewport={{ once: true }}
+            >
+              <SectionVisual type="robot" />
+            </motion.div>
           </div>
 
           <div className="grid md:grid-cols-2 gap-8">
@@ -220,7 +272,6 @@ function App() {
           </div>
         </section>
 
-        {/* Timeline */}
         <motion.section
           className="mt-24"
           initial={{ opacity: 0, y: 30 }}
@@ -232,11 +283,17 @@ function App() {
 
           <div className="space-y-6 border-l border-white/10 pl-6">
             {[
-              ["2021 - 2023", "Full Stack Developer @ My Influency"],
+              ["2021 - 2022", "Web Developer Intern @ My Influency"],
               ["2023", "B.S. Computer Science @ UC Riverside"],
-              ["2024", "Software Engineer @ Arctex"],
-              ["2024 - Present", "M.S. Artificial Intelligence @ San Jose State University"],
-              ["2025 - Present", "Building AI, recommender, and full-stack projects"],
+              ["2024", "Software Engineer Intern @ Arctex"],
+              [
+                "2024 - Present",
+                "M.S. Artificial Intelligence @ San Jose State University",
+              ],
+              [
+                "2025 - Present",
+                "Building AI, recommender, and full-stack projects",
+              ],
             ].map(([year, text]) => (
               <div key={year}>
                 <p className="text-teal-400 font-semibold">{year}</p>
@@ -246,39 +303,56 @@ function App() {
           </div>
         </motion.section>
 
-        {/* Contact */}
-        <section id="contact" className="mt-24 pb-20 text-center">
-          <p className="text-teal-400 mb-2">Get in touch</p>
-          <h3 className="text-4xl font-semibold mb-6">Let's connect</h3>
-
-          <div className="flex flex-wrap justify-center gap-4">
-            <a
-              href="https://github.com/AaronH2021"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="bg-gray-900 border border-white/10 hover:border-teal-400 py-3 px-6 rounded-full inline-flex items-center gap-2"
+        <section id="contact" className="mt-24 pb-20">
+          <div className="grid md:grid-cols-2 gap-10 items-center">
+            <motion.div
+              initial={{ opacity: 0, x: -40 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.7 }}
+              viewport={{ once: true }}
             >
-              <FaGithub />
-              GitHub
-            </a>
+              <p className="text-teal-400 mb-2">Get in touch</p>
+              <h3 className="text-4xl font-semibold mb-6">Let's connect</h3>
 
-            <a
-              href="https://www.linkedin.com/in/aaron-hung/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="bg-gray-900 border border-white/10 hover:border-teal-400 py-3 px-6 rounded-full inline-flex items-center gap-2"
-            >
-              <FaLinkedin />
-              LinkedIn
-            </a>
+              <div className="flex flex-wrap gap-4">
+                <a
+                  href="https://github.com/AaronH2021"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="bg-gray-900 border border-white/10 hover:border-teal-400 py-3 px-6 rounded-full inline-flex items-center gap-2"
+                >
+                  <FaGithub />
+                  GitHub
+                </a>
 
-            <a
-              href="mailto:aaronhung50@gmail.com"
-              className="bg-gray-900 border border-white/10 hover:border-teal-400 py-3 px-6 rounded-full inline-flex items-center gap-2"
+                <a
+                  href="https://www.linkedin.com/in/aaron-hung/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="bg-gray-900 border border-white/10 hover:border-teal-400 py-3 px-6 rounded-full inline-flex items-center gap-2"
+                >
+                  <FaLinkedin />
+                  LinkedIn
+                </a>
+
+                <a
+                  href="mailto:aaronhung50@gmail.com"
+                  className="bg-gray-900 border border-white/10 hover:border-teal-400 py-3 px-6 rounded-full inline-flex items-center gap-2"
+                >
+                  <FaEnvelope />
+                  Email
+                </a>
+              </div>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, x: 40 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.7 }}
+              viewport={{ once: true }}
             >
-              <FaEnvelope />
-              Email
-            </a>
+              <SectionVisual type="phone" />
+            </motion.div>
           </div>
         </section>
       </main>
