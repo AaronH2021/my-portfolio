@@ -143,7 +143,7 @@ function App() {
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
         >
-          <h3 className="text-3xl font-semibold mb-8">Abilities</h3>
+          <h3 className="text-3xl font-semibold mb-8">Skills</h3>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
